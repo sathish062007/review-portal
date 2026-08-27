@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasatz Solutions - Customer Review Portal</title>
+    <meta name="description" content="Share your experience with Hasatz Solutions. View customer reviews, ratings, and feedback on digital IT solutions.">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="brand-logo-container">
+                <img src="assets/logo.jpg" alt="Hasatz Solutions Logo" class="brand-logo-img">
+                <div class="brand-text">
+                    <span class="brand-name">HASATZ</span>
+                    <span class="brand-tagline">SOLUTIONS</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Menu -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#reviews-section" class="nav-link">Reviews</a>
+                <a href="#write-review" class="nav-link">Write a Review</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#write-review" class="btn btn-primary btn-nav">
+                    <i class="fa-solid fa-star"></i> Write a Review
+                </a>
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="mobile-drawer-header">
+            <div class="brand-logo-container">
+                <img src="assets/logo.jpg" alt="Hasatz Solutions Logo" class="brand-logo-img">
+                <div class="brand-text">
+                    <span class="brand-name">HASATZ</span>
+                    <span class="brand-tagline">SOLUTIONS</span>
+                </div>
+            </div>
+            <button class="close-drawer" id="close-drawer-btn" aria-label="Close menu">&times;</button>
+        </div>
+        <div class="mobile-drawer-links">
+            <a href="#hero" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#reviews-section" class="mobile-nav-link"><i class="fa-solid fa-comments"></i> Reviews</a>
+            <a href="#write-review" class="mobile-nav-link"><i class="fa-solid fa-pen-to-square"></i> Write a Review</a>
+        </div>
+        <div class="mobile-drawer-footer">
+            <a href="#write-review" class="btn btn-primary btn-block mobile-drawer-btn">
+                <i class="fa-solid fa-star"></i> Write a Review
+            </a>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge hero-badge">
+                        <i class="fa-solid fa-shield-check"></i> Verified Client Feedback
+                    </div>
+                    <h1 class="hero-title">Hasatz Solutions</h1>
+                    <p class="hero-quote">“Your Experience. Your Feedback. Our Growth.”</p>
+                    <p class="hero-subtext">
+                        Tell us about your experience with Hasatz Solutions and help us deliver better digital solutions.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#write-review" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-star"></i> ⭐ Write a Review
+                        </a>
+                        <a href="#reviews-section" class="btn btn-outline btn-lg">
+                            <i class="fa-solid fa-list-check"></i> Explore Reviews
+                        </a>
+                    </div>
+
+                    <!-- Overall Rating Visualization Banner -->
+                    <div class="rating-overview-card">
+                        <div class="overview-rating-num-box">
+                            <span class="rating-large-val" id="hero-avg-rating">4.9</span>
+                            <span class="rating-max-val">/ 5</span>
+                        </div>
+                        <div class="overview-rating-details">
+                            <div class="stars-outer">
+                                <div class="stars-inner" id="hero-stars-fill" style="width: 98%;"></div>
+                            </div>
+                            <p class="overview-reviews-count" id="hero-reviews-count-text">Based on 128 Reviews</p>
+                            <span class="satisfaction-badge" id="hero-satisfaction-text">
+                                <i class="fa-solid fa-circle-check"></i> 98% Customer Satisfaction
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Graphic Brand Showcase -->
+                <div class="hero-graphic">
+                    <div class="hero-brand-card text-center" style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: var(--radius-xl); padding: 3rem 2rem; box-shadow: var(--shadow-lg);">
+                        <img src="assets/logo.jpg" alt="Hasatz Solutions Logo" style="height: 120px; width: auto; margin: 0 auto 1.5rem auto; border-radius: var(--radius-md); box-shadow: 0 4px 14px rgba(0,0,0,0.15);">
+                        <h3 style="font-size: 1.5rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.35rem;">HASATZ SOLUTIONS</h3>
+                        <p style="color: var(--primary-green); font-weight: 700; font-size: 0.875rem; letter-spacing: 0.15em; margin-bottom: 1.5rem;">INNOVATE &bull; BUILD &bull; ELEVATE</p>
+                        <div style="display: flex; justify-content: center; gap: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+                            <div>
+                                <strong style="display: block; font-size: 1.25rem; color: var(--text-primary);" id="stat-happy-clients">100%</strong>
+                                <span style="font-size: 0.8rem; color: var(--text-secondary);">Verified Feedback</span>
+                            </div>
+                            <div>
+                                <strong style="display: block; font-size: 1.25rem; color: var(--primary-green);">Fast & Reliable</strong>
+                                <span style="font-size: 0.8rem; color: var(--text-secondary);">24/7 IT Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Reviews Section -->
+        <section class="section featured-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Client Testimonials</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                    <p class="section-desc">Read highlighted feedback from business leaders who rely on Hasatz Solutions.</p>
+                </div>
+
+                <div class="featured-grid" id="featured-reviews-grid">
+                    <!-- Dynamic Featured Reviews Rendered via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Rating Analytics Summary Section -->
+        <section class="section analytics-section">
+            <div class="container">
+                <div class="analytics-card">
+                    <div class="analytics-header">
+                        <div>
+                            <h3 class="analytics-title">Customer Reviews Rating Breakdown</h3>
+                            <p class="analytics-subtitle">Real-time satisfaction statistics based on verified client feedback</p>
+                        </div>
+                        <div class="analytics-score-box">
+                            <span class="score-num" id="summary-avg-rating">4.9</span>
+                            <div class="score-stars">★★★★★</div>
+                            <span class="score-count" id="summary-total-count">128 Reviews</span>
+                        </div>
+                    </div>
+
+                    <div class="rating-bars-container" id="rating-bars-wrapper">
+                        <!-- 5 Star -->
+                        <div class="rating-bar-row">
+                            <span class="bar-label">5 Star</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" id="bar-fill-5" style="width: 85%;"></div>
+                            </div>
+                            <span class="bar-percent" id="bar-percent-5">85%</span>
+                        </div>
+
+                        <!-- 4 Star -->
+                        <div class="rating-bar-row">
+                            <span class="bar-label">4 Star</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" id="bar-fill-4" style="width: 10%;"></div>
+                            </div>
+                            <span class="bar-percent" id="bar-percent-4">10%</span>
+                        </div>
+
+                        <!-- 3 Star -->
+                        <div class="rating-bar-row">
+                            <span class="bar-label">3 Star</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" id="bar-fill-3" style="width: 3%;"></div>
+                            </div>
+                            <span class="bar-percent" id="bar-percent-3">3%</span>
+                        </div>
+
+                        <!-- 2 Star -->
+                        <div class="rating-bar-row">
+                            <span class="bar-label">2 Star</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" id="bar-fill-2" style="width: 1%;"></div>
+                            </div>
+                            <span class="bar-percent" id="bar-percent-2">1%</span>
+                        </div>
+
+                        <!-- 1 Star -->
+                        <div class="rating-bar-row">
+                            <span class="bar-label">1 Star</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" id="bar-fill-1" style="width: 1%;"></div>
+                            </div>
+                            <span class="bar-percent" id="bar-percent-1">1%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Review Form Section -->
+        <section class="section form-section" id="write-review">
+            <div class="container">
+                <div class="form-wrapper-card">
+                    <div class="form-header text-center">
+                        <span class="section-subtitle">Your Voice Matters</span>
+                        <h2 class="section-title">Share Your Experience</h2>
+                        <p class="section-desc">Submit your honest review about Hasatz Solutions. Your input empowers us to grow.</p>
+                    </div>
+
+                    <form id="review-form" class="review-form" novalidate>
+                        
+                        <div class="form-grid">
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Rahul Sharma" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your full name.</span>
+                            </div>
+
+                            <!-- Email (Optional) -->
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address <span class="optional">(Optional)</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" class="form-control" placeholder="e.g. rahul@example.com">
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <!-- Service Dropdown -->
+                            <div class="form-group">
+                                <label for="service" class="form-label">Service / Project Used <span class="required">*</span></label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-briefcase input-icon"></i>
+                                    <select id="service" name="service" class="form-control" required>
+                                        <option value="" disabled selected>Select a Service</option>
+                                        <option value="Website Development">Website Development</option>
+                                        <option value="E-Commerce Website">E-Commerce Website</option>
+                                        <option value="POS Billing System">POS Billing System</option>
+                                        <option value="UI/UX Design">UI/UX Design</option>
+                                        <option value="Business Website">Business Website</option>
+                                        <option value="Custom Software">Custom Software</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <span class="error-msg" id="service-error">Please select the service you used.</span>
+                            </div>
+
+                            <!-- Avatar Selection / Upload Option -->
+                            <div class="form-group">
+                                <label class="form-label">Profile Avatar</label>
+                                <div class="avatar-picker-container">
+                                    <div class="avatar-presets" id="avatar-presets">
+                                        <button type="button" class="avatar-option selected" data-avatar="preset-1" title="Emerald Avatar">
+                                            <div class="avatar avatar-sm avatar-emerald">HS</div>
+                                        </button>
+                                        <button type="button" class="avatar-option" data-avatar="preset-2" title="Blue Avatar">
+                                            <div class="avatar avatar-sm avatar-blue">CL</div>
+                                        </button>
+                                        <button type="button" class="avatar-option" data-avatar="preset-3" title="Purple Avatar">
+                                            <div class="avatar avatar-sm avatar-purple">IT</div>
+                                        </button>
+                                        <button type="button" class="avatar-option" data-avatar="preset-4" title="Dark Avatar">
+                                            <div class="avatar avatar-sm avatar-dark">DEV</div>
+                                        </button>
+                                    </div>
+                                    <div class="custom-avatar-upload">
+                                        <label for="avatar-file" class="upload-btn-label">
+                                            <i class="fa-solid fa-camera"></i> Upload Photo
+                                        </label>
+                                        <input type="file" id="avatar-file" accept="image/*" class="file-input-hidden">
+                                        <span id="file-chosen-text" class="file-chosen">No custom photo chosen</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Star Rating -->
+                        <div class="form-group text-center star-rating-group">
+                            <label class="form-label">Your Rating <span class="required">*</span></label>
+                            <div class="star-rating-widget" id="star-rating-widget">
+                                <button type="button" class="star-btn" data-value="1" aria-label="1 star"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="star-btn" data-value="2" aria-label="2 stars"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="star-btn" data-value="3" aria-label="3 stars"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="star-btn" data-value="4" aria-label="4 stars"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" class="star-btn" data-value="5" aria-label="5 stars"><i class="fa-solid fa-star"></i></button>
+                            </div>
+                            <div class="rating-text-indicator" id="rating-text-indicator">Click a star to rate</div>
+                            <input type="hidden" id="selected-rating" name="rating" value="0">
+                            <span class="error-msg text-center" id="rating-error">Please select a star rating.</span>
+                        </div>
+
+                        <!-- Review Text -->
+                        <div class="form-group">
+                            <label for="review-content" class="form-label">Review / Feedback <span class="required">*</span></label>
+                            <textarea id="review-content" name="review" rows="5" class="form-control textarea-control" placeholder="Describe your experience working with Hasatz Solutions..." required></textarea>
+                            <span class="error-msg" id="review-error">Please write your review feedback (at least 10 characters).</span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="form-actions text-center">
+                            <button type="submit" class="btn btn-primary btn-xl" id="submit-review-btn">
+                                <i class="fa-solid fa-paper-plane"></i> Submit Review
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Reviews Dashboard Section -->
+        <section class="section dashboard-section" id="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-subtitle">Customer Portal</span>
+                        <h2 class="section-title">All Customer Reviews</h2>
+                    </div>
+                    <div class="reviews-count-badge" id="dashboard-total-badge">
+                        Showing <strong id="visible-count">0</strong> Reviews
+                    </div>
+                </div>
+
+                <!-- Control Bar: Search, Rating Filter, Service Filter, Sort -->
+                <div class="controls-card">
+                    <!-- Search Input -->
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="search-input" class="search-input" placeholder="Search by customer name, review, or service...">
+                        <button type="button" id="clear-search-btn" class="clear-search-btn" title="Clear Search">&times;</button>
+                    </div>
+
+                    <!-- Filters and Sort Row -->
+                    <div class="filters-row">
+                        <!-- Rating Pills -->
+                        <div class="rating-pills" id="rating-pills">
+                            <button type="button" class="pill-btn active" data-filter="all">All</button>
+                            <button type="button" class="pill-btn" data-filter="5"><i class="fa-solid fa-star"></i> 5 Star</button>
+                            <button type="button" class="pill-btn" data-filter="4"><i class="fa-solid fa-star"></i> 4 Star</button>
+                            <button type="button" class="pill-btn" data-filter="3"><i class="fa-solid fa-star"></i> 3 Star</button>
+                            <button type="button" class="pill-btn" data-filter="2"><i class="fa-solid fa-star"></i> 2 Star</button>
+                            <button type="button" class="pill-btn" data-filter="1"><i class="fa-solid fa-star"></i> 1 Star</button>
+                        </div>
+
+                        <!-- Dropdowns -->
+                        <div class="select-filters">
+                            <!-- Service Filter -->
+                            <div class="filter-select-wrapper">
+                                <i class="fa-solid fa-filter select-icon"></i>
+                                <select id="service-filter" class="filter-select">
+                                    <option value="all">All Services</option>
+                                    <option value="Website Development">Website Development</option>
+                                    <option value="E-Commerce Website">E-Commerce Website</option>
+                                    <option value="POS Billing System">POS Billing System</option>
+                                    <option value="UI/UX Design">UI/UX Design</option>
+                                    <option value="Business Website">Business Website</option>
+                                    <option value="Custom Software">Custom Software</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Sorting Select -->
+                            <div class="filter-select-wrapper">
+                                <i class="fa-solid fa-arrow-down-short-wide select-icon"></i>
+                                <select id="sort-select" class="filter-select">
+                                    <option value="newest">Newest First</option>
+                                    <option value="oldest">Oldest First</option>
+                                    <option value="highest">Highest Rating</option>
+                                    <option value="lowest">Lowest Rating</option>
+                            <!-- Export Data Button -->
+                            <button type="button" id="export-reviews-btn" class="pill-btn" title="Download all client reviews as a JSON backup">
+                                <i class="fa-solid fa-download"></i> Export Backup
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews Grid -->
+                <div class="reviews-grid" id="reviews-grid">
+                    <!-- Review cards generated via JS -->
+                </div>
+
+                <!-- Empty State -->
+                <div class="empty-state hidden" id="empty-state">
+                    <div class="empty-icon"><i class="fa-solid fa-comment-slash"></i></div>
+                    <h3>No Reviews Found</h3>
+                    <p>We couldn't find any reviews matching your search and filter criteria.</p>
+                    <button type="button" class="btn btn-outline" id="reset-filters-btn">
+                        <i class="fa-solid fa-rotate-left"></i> Reset All Filters
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand-col">
+                    <a href="#hero" class="brand-logo-container footer-logo">
+                        <img src="assets/logo.jpg" alt="Hasatz Solutions Logo" class="brand-logo-img">
+                        <div class="brand-text">
+                            <span class="brand-name light-text">HASATZ</span>
+                            <span class="brand-tagline">SOLUTIONS</span>
+                        </div>
+                    </a>
+                    <p class="footer-motto">
+                        “Building Digital Solutions. Creating Better Experiences.”
+                    </p>
+                    <p class="footer-bio">
+                        Hasatz Solutions is a premier IT development agency specializing in Web Applications, Custom Software, POS Systems, and UI/UX engineering.
+                    </p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#hero"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#reviews-section"><i class="fa-solid fa-chevron-right"></i> Customer Reviews</a></li>
+                        <li><a href="#write-review"><i class="fa-solid fa-chevron-right"></i> Write a Review</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-col-title">Services</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#reviews-section"><i class="fa-solid fa-chevron-right"></i> Website Development</a></li>
+                        <li><a href="#reviews-section"><i class="fa-solid fa-chevron-right"></i> E-Commerce Solutions</a></li>
+                        <li><a href="#reviews-section"><i class="fa-solid fa-chevron-right"></i> POS Billing Systems</a></li>
+                        <li><a href="#reviews-section"><i class="fa-solid fa-chevron-right"></i> Custom Software & UI/UX</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social-col">
+                    <h4 class="footer-col-title">Connect With Us</h4>
+                    <p class="footer-social-desc">Follow our journey and speak with our digital consultants directly.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/hasatz_solutions?igsi=YTJra3RnbTBhNzlj" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&amp;lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BCd7%2BfuGpTp2fYX5fv%2BMV%2BA%3D%3D" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://wa.me/918838303167" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hasatz Solutions. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <span>Privacy Policy</span>
+                    <span class="dot">&bull;</span>
+                    <span>Terms of Service</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Floating Action Button (FAB) -->
+    <a href="#write-review" class="mobile-fab" id="mobile-fab" aria-label="Write a review">
+        <i class="fa-solid fa-star"></i>
+        <span>Write Review</span>
+    </a>
+
+    <!-- Toast Notification Element -->
+    <div class="toast-container" id="toast-container">
+        <div class="toast" id="toast">
+            <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <div class="toast-content">
+                <h4 class="toast-title" id="toast-title">Review submitted successfully!</h4>
+                <p class="toast-msg" id="toast-message">Thank you for sharing your experience with Hasatz Solutions.</p>
+            </div>
+            <button class="toast-close" id="toast-close-btn">&times;</button>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
